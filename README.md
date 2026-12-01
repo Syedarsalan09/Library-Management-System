@@ -1,11 +1,11 @@
 
-# IICS College Website
+# Library Management System
 
 ## 🚀 Live Demo
-[Visit Live Website](https://iics-college-frontend.onrender.com)
+[Visit Live Website](https://library-management-system-frontend-vufg.onrender.com)
 
 ## 💻 GitHub Repository
-https://github.com/Syedarsalan09/iics-college-website
+https://github.com/Syedarsalan09/Library-Management-System
 
 ## 🛠️ Technologies Used
 - React.js
